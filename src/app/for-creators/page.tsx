@@ -32,9 +32,14 @@ export default function ForCreatorsPage() {
           </ul>
 
           <div className="flex items-center gap-4">
-            <button className="hidden sm:inline px-4 py-2 rounded-md bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium transition">
+            <a 
+              href="https://form.typeform.com/to/RmOcyei9"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden sm:inline px-4 py-2 rounded-md bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium transition"
+            >
               Become an AI Actor
-            </button>
+            </a>
             <button className="px-5 py-2 rounded-md bg-gray-900 hover:bg-black text-white font-semibold flex items-center gap-2 transition">
               Login
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" className="w-4 h-4">
@@ -59,12 +64,17 @@ export default function ForCreatorsPage() {
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-10 py-5 rounded-2xl text-lg font-bold shadow-[0_20px_50px_rgba(59,130,246,0.3)] hover:shadow-[0_25px_60px_rgba(59,130,246,0.4)] hover:-translate-y-0.5 transition-all duration-300">
+          <a 
+            href="https://form.typeform.com/to/RmOcyei9"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-10 py-5 rounded-2xl text-lg font-bold shadow-[0_20px_50px_rgba(59,130,246,0.3)] hover:shadow-[0_25px_60px_rgba(59,130,246,0.4)] hover:-translate-y-0.5 transition-all duration-300"
+          >
             <span>Create Your Digital Twin</span>
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2.5" stroke="currentColor" className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14m-7-7 7 7-7 7" />
             </svg>
-          </button>
+          </a>
         </div>
       </section>
 
@@ -235,12 +245,17 @@ export default function ForCreatorsPage() {
 
           {/* CTA Button */}
           <div className="relative z-10 text-center mt-8">
-            <button className="group relative inline-flex items-center justify-center gap-3 bg-white hover:bg-gray-50 text-gray-900 px-10 py-4 rounded-2xl text-lg font-bold shadow-[0_20px_50px_rgba(0,0,0,0.2)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.3)] hover:-translate-y-0.5 transition-all duration-300 mx-auto">
+            <a 
+              href="https://form.typeform.com/to/RmOcyei9"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative inline-flex items-center justify-center gap-3 bg-white hover:bg-gray-50 text-gray-900 px-10 py-4 rounded-2xl text-lg font-bold shadow-[0_20px_50px_rgba(0,0,0,0.2)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.3)] hover:-translate-y-0.5 transition-all duration-300 mx-auto"
+            >
               <span>Create Your Digital Twin</span>
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2.5" stroke="currentColor" className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
-            </button>
+            </a>
           </div>
         </div>
       </section>
